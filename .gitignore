@@ -1,0 +1,21 @@
+*.class
+# Java compiled files
+*.class
+
+# Generated build folders
+dist/
+installer/
+package-input/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
